@@ -11,7 +11,6 @@ const FEATURES = [
   { href: "/etiquette", title: "조문 예절", desc: "절하는 횟수, 봉투 쓰는 법처럼 막상 헷갈리는 것들." },
   { href: "/support", title: "지원금", desc: "사망일시금·장제급여 등 받을 수 있는 지원을 안내합니다." },
   { href: "/terms", title: "용어 사전", desc: "장지, 봉안당, 발인 같은 낯선 말을 쉽게 풀었습니다." },
-  { href: "/community", title: "커뮤니티", desc: "먼저 같은 길을 지나온 사람들의 이야기. 익명으로." },
 ];
 
 export default function Home() {

@@ -21,5 +21,4 @@
 
 ## 기타
 
-- [커뮤니티](https://yeobaek.wooki.cc/community): 익명으로 고민과 위로를 나누는 공간.
 - [소스 코드](https://github.com/wooinwoo/yeobaek)

@@ -6,8 +6,7 @@ export type SearchCategory =
   | "예절"
   | "지원금"
   | "FAQ"
-  | "용어"
-  | "커뮤니티";
+  | "용어";
 
 export type SearchEntry = {
   /** 결과 식별자 (중복 방지) */
@@ -259,23 +258,13 @@ const PAGE_ENTRIES: SearchEntry[] = [
     category: "FAQ",
   },
   {
-    id: "page-community",
-    title: "커뮤니티",
+    id: "faq-mind",
+    title: "너무 힘들 때 이야기할 곳",
     summary:
-      "익명으로 고민과 위로를 나누는 따뜻한 공간. 같은 길을 지나온 이들과 함께.",
-    keywords: [
-      "커뮤니티",
-      "위로",
-      "공감",
-      "익명",
-      "고민",
-      "심리",
-      "상담",
-      "자살예방",
-      "정신건강",
-    ],
-    href: "/community",
-    category: "커뮤니티",
+      "자살예방상담(109)과 정신건강상담(1577-0199)에서 24시간 도움을 받을 수 있습니다.",
+    keywords: ["위로", "고민", "심리", "상담", "자살예방", "정신건강"],
+    href: "/faq#mind",
+    category: "FAQ",
   },
 ];
 
@@ -513,5 +502,4 @@ export const CATEGORY_ORDER: SearchCategory[] = [
   "지원금",
   "FAQ",
   "용어",
-  "커뮤니티",
 ];

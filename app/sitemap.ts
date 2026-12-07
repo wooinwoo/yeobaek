@@ -24,7 +24,6 @@ const ROUTES: Route[] = [
   { path: "support", changeFrequency: "monthly", priority: 0.7 },
   { path: "faq", changeFrequency: "monthly", priority: 0.7 },
   { path: "terms", changeFrequency: "monthly", priority: 0.6 },
-  { path: "community", changeFrequency: "daily", priority: 0.6 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
