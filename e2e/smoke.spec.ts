@@ -18,7 +18,7 @@ test.describe("홈", () => {
 
     // 데스크탑 네비에 핵심 메뉴 노출.
     const nav = page.getByRole("navigation").first();
-    await expect(nav.getByRole("link", { name: "커뮤니티" })).toBeVisible();
+    await expect(nav.getByRole("link", { name: "자주 묻는 질문" })).toBeVisible();
   });
 
   test("히어로 CTA로 유족 길잡이로 이동한다", async ({ page }) => {

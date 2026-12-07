@@ -45,8 +45,8 @@ describe("searchSite", () => {
   });
 
   it("대소문자/공백을 무시하고 매칭한다", () => {
-    const a = searchSite("커뮤니티");
-    const b = searchSite("  커뮤니티  ");
+    const a = searchSite("상속");
+    const b = searchSite("  상속  ");
     expect(b.length).toBe(a.length);
     expect(b.length).toBeGreaterThan(0);
   });
